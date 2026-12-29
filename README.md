@@ -2,7 +2,7 @@
 
 > 用科学方法发现、验证并扩大个人创造经济价值的能力。
 
-[在线使用](https://aipmandy.github.io/FreeWealth/) · [科学模型地图](docs/science-map.md) · [研究协议](docs/research-protocol.md) · [30 天行动方案](docs/30-day-playbook.md) · [实验台账](experiments/registry.csv) · [AI 酋长 Andy](https://metaver.vip/) · 微信 `AIPMAndy`
+[在线使用](https://aipmandy.github.io/FreeWealth/) · [科学模型地图](docs/science-map.md) · [研究协议](docs/research-protocol.md) · [30 天行动方案](docs/30-day-playbook.md) · [实验台账](experiments/registry.csv) · [AI酋长Andy](https://metaver.vip/) · 微信 `AIPMAndy`
 
 FreeWealth 是一个研究与实验工具项目，不是投资荐股、收益保证或物理学直接预测财富的系统。我们把成熟数学方法、跨领域模型和科学启发明确分级，以真实付费、贡献利润、投入时间和风险来评估商业假设。
 
@@ -56,6 +56,6 @@ v0.1：20 个候选模型、研究规范、30 天行动方案、实验台账、�
 
 ## 项目信息
 
-**AI 酋长 Andy · 星觉科技** — [在线网站](https://aipmandy.github.io/FreeWealth/) · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/) · 微信 `AIPMAndy` · [GitHub](https://github.com/AIPMAndy/FreeWealth)
+**AI酋长Andy · 星觉科技** — [在线网站](https://aipmandy.github.io/FreeWealth/) · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/) · 微信 `AIPMAndy` · [GitHub](https://github.com/AIPMAndy/FreeWealth)
 
 许可：MIT（见 LICENSE）。

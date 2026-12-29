@@ -1,0 +1,107 @@
+{
+  "product": "FreeWealth",
+  "format": "static worked example",
+  "locale": [
+    "zh-CN",
+    "en"
+  ],
+  "homepage": "https://aipmandy.github.io/FreeWealth/",
+  "example_url": "https://aipmandy.github.io/FreeWealth/#capacity-example",
+  "title": {
+    "zh-CN": "单月试算 · 产能",
+    "en": "Monthly example · Capacity"
+  },
+  "question": {
+    "zh-CN": "示例中有 50 单需求，为什么只能履约 40 单？",
+    "en": "Why can the example fill only 40 of 50 orders?"
+  },
+  "answer": {
+    "zh-CN": "示例共有 100 小时。扣掉 20 小时固定运营时间，剩下 80 小时。每单需要 2 小时，最多履约 40 单，还有 10 单超出产能。",
+    "en": "The example starts with 100 hours. After 20 hours of overhead, 80 hours remain. At two hours per order, 40 can be filled and 10 remain unserved."
+  },
+  "read_only": true,
+  "login_required": false,
+  "instructions": {
+    "zh-CN": "只读公开样例。直接读取本文件与依据，按给定输入复核预期结果。无需请求用户数据，也没有提交接口。",
+    "en": "Read this file and its public sources. Check the supplied inputs against the expected result. No personal data or submission endpoint is needed."
+  },
+  "inputs": {
+    "demand": 50,
+    "availableHours": 100,
+    "fixedHours": 20,
+    "hoursPerOrder": 2
+  },
+  "expected": {
+    "capacity": 40,
+    "orders": 40,
+    "unserved": 10,
+    "hours": 100
+  },
+  "method": {
+    "zh-CN": "使用初始示例的需求和工时。先算可履约上限 (100 − 20) ÷ 2，再取上限与需求的较小值。",
+    "en": "Use the default demand and workload. Compute capacity as (100 − 20) ÷ 2, then take the smaller of demand and capacity."
+  },
+  "limits": {
+    "zh-CN": "仅说明示例的工时约束。无需提供真实业务数据，试算不能用来预测收益。",
+    "en": "This example only explains capacity. It requires no business records and does not predict earnings."
+  },
+  "on_error": {
+    "zh-CN": "工时不能是负数。固定工时超过可用工时时，模型标记情景不可行。每单工时为零时不要用除法计算产能。",
+    "en": "Hours cannot be negative. The model flags a scenario as infeasible when overhead exceeds available time. Do not divide by zero when per-order hours are zero."
+  },
+  "sources": [
+    {
+      "title": {
+        "zh-CN": "计算模型",
+        "en": "Calculation model"
+      },
+      "url": "https://aipmandy.github.io/FreeWealth/model.js"
+    },
+    {
+      "title": {
+        "zh-CN": "指标定义",
+        "en": "Metric definitions (Chinese)"
+      },
+      "url": "https://aipmandy.github.io/FreeWealth/docs/research-protocol.md"
+    }
+  ],
+  "next": {
+    "label": {
+      "zh-CN": "打开经营模拟器",
+      "en": "Open the simulator"
+    },
+    "url": "https://aipmandy.github.io/FreeWealth/#results"
+  },
+  "display": [
+    {
+      "label": {
+        "zh-CN": "需求",
+        "en": "Demand"
+      },
+      "value": {
+        "zh-CN": "50 单",
+        "en": "50 orders"
+      }
+    },
+    {
+      "label": {
+        "zh-CN": "可履约",
+        "en": "Can fill"
+      },
+      "value": {
+        "zh-CN": "40 单",
+        "en": "40 orders"
+      }
+    },
+    {
+      "label": {
+        "zh-CN": "未满足",
+        "en": "Unserved"
+      },
+      "value": {
+        "zh-CN": "10 单",
+        "en": "10 orders"
+      }
+    }
+  ]
+}

@@ -88,7 +88,7 @@ for(const [zh,eng,group] of groups){
  $('fields').append(box);
 }
 const fmt=v=>new Intl.NumberFormat(L('zh-CN','en'),{maximumFractionDigits:1,notation:Math.abs(v)>1e9?'scientific':'standard'}).format(v);
-const cash=v=>'¥'+fmt(v);
+const cash=v=>(v<0?'−':'')+'¥'+fmt(Math.abs(v));
 function draw(p,r){
  const max=Math.max(200,Math.ceil(p.availableHours/50)*50);
  const x=h=>36+422*h/max,y=o=>118-98*o/Math.max(r.demand,1);

@@ -13,13 +13,99 @@
 <meta property="og:image:alt" content="FreeWealth · 单月经营模拟器与财富实验室">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://metaver.vip/#person","name":"AI酋长Andy","alternateName":"AIPMAndy","url":"https://metaver.vip/","sameAs":["https://github.com/AIPMAndy/AIPMAndy","https://x.com/AIPMAndy"],"jobTitle":"AI 产品与内容创作者"},{"@type":"WebSite","@id":"https://aipmandy.github.io/FreeWealth/#website","name":"FreeWealth · 单月经营模拟器与财富实验室","url":"https://aipmandy.github.io/FreeWealth/","inLanguage":["zh-CN","en"],"publisher":{"@id":"https://metaver.vip/#person"},"description":"用曝光、价格、成本和可用工时试算订单、贡献利润与经营结余。演示情景仅供模型研究，所有输入仅在本页计算。"},{"@type":"WebPage","@id":"https://aipmandy.github.io/FreeWealth/#webpage","name":"FreeWealth · 单月经营模拟器与财富实验室","url":"https://aipmandy.github.io/FreeWealth/","description":"用曝光、价格、成本和可用工时试算订单、贡献利润与经营结余。演示情景仅供模型研究，所有输入仅在本页计算。","inLanguage":["zh-CN","en"],"isPartOf":{"@id":"https://aipmandy.github.io/FreeWealth/#website"},"author":{"@id":"https://metaver.vip/#person"}}]}</script>
-<link rel="alternate" type="text/plain" href="https://aipmandy.github.io/FreeWealth/llms.txt" title="llms.txt"><link rel="stylesheet" href="ledger.css"></head>
+<link rel="alternate" type="text/plain" href="https://aipmandy.github.io/FreeWealth/llms.txt" title="llms.txt"><link rel="stylesheet" href="ledger.css"><style>
+/* Result actions keep the surrounding product's palette. */
+.kit-result,.kit-dialog,.kit-landing{box-sizing:border-box;min-width:0;font:400 15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:normal;text-align:start;overflow-wrap:anywhere}
+.kit-result{color:inherit;border-top:1px solid var(--line,#9ba5a6);padding:14px 0 4px;margin:14px 0 0;scroll-margin:88px 0;max-width:100%}
+.kit-landing{padding:9px 12px;border-inline-start:3px solid var(--kit-accent);margin:0 0 12px;background:var(--kit-soft);color:var(--kit-accent)}
+.kit-actions,.kit-header{display:flex;flex-wrap:wrap;align-items:center;gap:5px 16px}
+.kit-result .kit-actions{margin-top:6px}
+.kit-result :is(.kit-share,.kit-consult,.kit-pin),.kit-dialog :is(.kit-action,.kit-dismiss),.kit-dialog .kit-official{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;border:0;font-family:inherit;font-size:14px;font-weight:600;line-height:1.4;text-transform:none;letter-spacing:0;text-align:start;text-wrap:balance;white-space:normal;color:var(--kit-accent);padding:7px 0;border-radius:3px;box-shadow:none;background:transparent;text-decoration:underline;text-underline-offset:4px;touch-action:manipulation;cursor:pointer}
+.kit-result .kit-consult{font-weight:450;color:inherit}
+.kit-result .kit-pin{border:1px solid currentColor;padding:7px 12px}
+.kit-result .kit-pin:disabled{cursor:default;opacity:.65}
+.kit-result :focus-visible,.kit-dialog :focus-visible{outline:3px solid var(--kit-accent);outline-offset:3px}
+dialog.kit-dialog{--kit-accent:#164a58;position:fixed;inset:0;box-sizing:border-box;max-width:calc(100% - 24px);width:490px;max-height:calc(100vh - 36px);max-height:calc(100dvh - 36px - env(safe-area-inset-bottom));margin:auto;padding:clamp(16px,3vw,24px);background:#fdfdfb;color:#192932;border:1px solid #a3b5b6;border-radius:16px;overflow:auto;overscroll-behavior:contain;color-scheme:light;box-shadow:0 20px 90px #09162255}
+dialog.kit-dialog[open]{display:block}
+dialog.kit-dialog::backdrop{background:#071318ab}
+.kit-dialog .kit-header{justify-content:space-between;flex-wrap:nowrap;gap:8px;position:sticky;top:-1px;background:#fdfdfb;z-index:1}
+.kit-dialog .kit-header h2{margin:0;flex:1;min-width:0;letter-spacing:-.02em;color:inherit;font-family:inherit;font-size:21px;font-weight:700;line-height:1.25}
+.kit-dialog .kit-dismiss{min-width:48px;flex:none;text-decoration:none}
+.kit-dialog :is(.kit-policy,.kit-privacy,.kit-error,.kit-note){margin:7px 0;color:#304655;font:inherit;font-size:14px;line-height:1.5}
+.kit-dialog .kit-note{font-weight:650;color:#124d42}
+.kit-dialog .kit-error{color:#972e1d}
+.kit-dialog .kit-label{display:block;font-size:14px;margin:10px 0 6px;font-weight:600;text-align:start;color:inherit}
+.kit-dialog :is(.kit-field,.kit-url,.kit-preview,.kit-id){box-sizing:border-box;display:block;margin:6px 0 10px;min-height:44px;height:auto;width:100%;min-width:0;max-width:100%;border:1px solid #78898c;border-radius:7px;background:white;color:#172930;font:400 16px/1.5 system-ui,sans-serif;letter-spacing:0;padding:9px 11px;text-align:start;resize:vertical;box-shadow:none}
+.kit-dialog :is(.kit-field,.kit-url)::placeholder{color:#59666d}
+.kit-dialog input[aria-invalid=true]{border-color:#972e1d}
+.kit-dialog .kit-id{flex:0 1 122px;min-width:106px;margin:0;font-weight:650}
+.kit-dialog .kit-action{padding:9px 12px;background:var(--kit-accent);color:white;border-radius:7px;text-decoration:none}
+.kit-dialog .kit-actions{margin:4px 0 6px;gap:8px}
+.kit-dialog .kit-actions .kit-action:not(:first-child){background:transparent;border:1px solid var(--kit-accent);color:var(--kit-accent)}
+.kit-dialog [hidden]{display:none!important}
+.kit-dialog textarea.kit-preview{min-height:124px;max-height:32dvh}
+@media print{.kit-result,.kit-dialog,.kit-landing{display:none!important}}
+
+:root{--kit-accent:#1d39a9;--kit-soft:#e8edff}
+.kit-result.kit-ledger{margin:12px 0 0;padding:16px 18px 7px;border:1px solid #c8d4fb;background:#eef2ff;border-radius:14px}
+.kit-delta{font-variant-numeric:tabular-nums;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.kit-comparison strong{display:block;color:#132c91;font-size:17px}
+.kit-ledger .kit-pin{text-decoration:none;border-radius:9px;background:#fff}
+.kit-ledger .kit-actions{border-top:1px solid #c8d4fb;margin-top:12px;padding-top:5px}
+</style>
+<link rel="alternate" type="application/json" title="Public task example · 只读示例" href="./task.json">
+<style>
+:root{--sample-bg:#fdfdff;--sample-ink:#121a30;--sample-link:#223fa7;--sample-border:#cdd5ea;--sample-radius:16px;}
+.read-sample,.read-sample *{box-sizing:border-box}
+.read-sample{margin:26px 0 34px;text-align:start;padding:clamp(17px,3vw,30px);background:var(--sample-bg);color:var(--sample-ink);border:1px solid var(--sample-border);border-radius:var(--sample-radius);scroll-margin-top:96px;min-width:0;overflow-wrap:anywhere}
+.read-sample .sample-header{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap}
+.read-sample .sample-label,.read-sample .sample-label span{font:650 13px/1.5 system-ui,sans-serif;letter-spacing:.025em;color:var(--sample-link);margin:0}
+.read-sample h2{font-size:clamp(21px,2.2vw,30px);letter-spacing:-.025em;line-height:1.35;color:inherit;margin:8px 0 10px;text-wrap:balance;font-weight:650}
+.read-sample p,.read-sample p span{margin:0;font:inherit;line-height:1.64;letter-spacing:normal;text-wrap:pretty;color:inherit}
+.read-sample p{font-size:16px;max-width:70ch}
+.read-sample .sample-data{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:18px 0 12px;gap:0;border:0;border-block:1px solid var(--sample-border);background:transparent;border-radius:0;padding:13px 0}
+.read-sample .sample-data div{padding:0 12px;border:0;border-left:1px solid var(--sample-border);text-align:start;min-width:0;background:none}
+.read-sample .sample-data div:first-child{border:0;padding-left:0}
+.read-sample .sample-data dt{font:500 13px/1.55 system-ui,sans-serif;color:var(--sample-ink)}
+.read-sample .sample-data dd{margin:4px 0 0;font:650 clamp(16px,2vw,22px)/1.26 system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--sample-link);letter-spacing:-.02em}
+.read-sample .sample-links{display:flex;align-items:center;gap:0 20px;flex-wrap:wrap}
+.read-sample a,.sample-jump,.sample-js a{display:inline-flex;align-items:center;max-width:100%;min-height:44px;font-family:inherit;font-weight:550;font-size:14px;line-height:1.45;letter-spacing:0;text-decoration:underline;text-underline-offset:.23em;color:var(--sample-link);touch-action:manipulation}
+.sample-jump{display:inline;text-underline-offset:.18em;font-size:.94em;color:inherit}
+.read-sample a:focus-visible,.sample-jump:focus-visible,.sample-js a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.read-sample details{border-top:1px solid var(--sample-border);margin:6px 0 0;padding:0}
+.read-sample summary{color:inherit;cursor:pointer;font-size:15px;font-weight:550;padding:12px 0;line-height:1.5;min-height:44px}
+.read-sample details p{font-size:15px;margin-bottom:8px}
+.read-sample .sample-label{margin-bottom:5px}
+.read-sample .sample-limit{font-size:14px;margin-block:5px 0}
+.sample-js{margin-block:12px;padding:10px 15px;max-width:100%;background:var(--sample-bg);color:var(--sample-ink);border-left:3px solid var(--sample-link);line-height:1.45;font-size:15px}
+@media(max-width:520px){
+ .read-sample .sample-data div{padding-inline:8px}
+ .read-sample .sample-data div:last-child{padding-right:0}
+ .read-sample .sample-data dd{font-size:15px}
+ .read-sample .sample-links{gap:0 14px}
+ .read-sample h2{font-size:21px}
+ .read-sample{scroll-margin-top:72px}
+}
+@media(pointer:coarse){.sample-jump{display:inline-flex;min-height:44px}}
+@media(max-width:600px){
+ .sample-jump{display:flex;width:fit-content;min-height:44px;font-size:15px}
+ .read-sample .sample-links a{min-height:44px}
+}
+.read-sample summary:focus-visible{outline-offset:1px}
+.read-sample details[open] summary{margin-bottom:9px}
+.read-sample .sample-links{row-gap:4px}
+.read-sample .sample-links a:focus-visible{outline-offset:1px}
+.read-sample .sample-data{background:#edf1ff;border:0;border-radius:8px;padding-inline:10px}.read-sample .sample-data div:nth-child(2) dd{font-weight:750}
+</style>
+</head>
 <body><a class="skip" href="#inputs"><span data-en="Skip to inputs">跳到输入</span></a>
 <header><strong><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M1 29V15L15 1v14zM11 31V20L29 2v11zM21 31V21l9-9v11z" fill="#2849da"/></svg>FreeWealth</strong>
 <nav><a href="https://github.com/AIPMAndy/FreeWealth/blob/main/docs/science-map.md"><span data-en="20 models (Chinese)">20 个科学模型</span> ↗</a>
 <a href="https://github.com/AIPMAndy/FreeWealth/blob/main/docs/30-day-playbook.md"><span data-en="30-day plan (Chinese)">30 天行动计划</span> ↗</a></nav><button id="language" type="button" aria-label="EN · Switch to English" lang="en">EN</button></header>
-<main><div class="intro"><div><h1><span data-en="Monthly business simulator">单月经营模拟器</span></h1>
-<p><span data-en="Change the hours available to see how many orders you can fill. These are examples, not earnings forecasts.">试着增加可用工时，看看能多接几单。示例仅用于演算，不代表业绩或收入预测。</span></p></div>
+<main>
+<noscript><div class="sample-js">互动功能需要 JavaScript。<a href="#capacity-example">直接看公开示例</a> · <a lang="en" href="./task.json">Read the example in English (JSON)</a></div></noscript>
+<div class="intro"><div><h1><span data-en="Monthly business simulator">单月经营模拟器</span></h1>
+<p><span data-en="Move the hours slider to compare orders and contribution. Examples only, no earnings forecast.">拖动工时，对比订单和贡献利润的变化。示例仅供试算，不预测收入。</span> <a class="sample-jump" href="#capacity-example"><span data-en="Capacity example">看产能怎么算</span></a></p></div>
 <button id="reset"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v6h6M4 10a8 8 0 1 1 .6 6"/></svg><span data-en="Reset">重置示例</span></button></div>
 <div class="desk">
 <section id="results" tabindex="-1">
@@ -41,6 +127,21 @@
 <section id="inputs" tabindex="-1"><h2><span data-en="Edit assumptions">调整假设</span></h2><p><span data-en="Your inputs stay on this page and never appear in shared links.">仅在本页计算，输入不会上传或写入分享链接。</span></p>
 <a class="recap" href="#results"><span data-en="Contribution">贡献利润</span> <strong id="recapValue"></strong> ↑</a><div id="fields"></div></section>
 </div>
+<section class="read-sample" id="capacity-example" tabindex="-1" aria-labelledby="capacity-example-q" itemscope itemtype="https://schema.org/WebPageElement">
+<div class="sample-label"><span data-en="Monthly example · Capacity">单月试算 · 产能</span></div>
+<h2 id="capacity-example-q" itemprop="name"><span data-en="Why can the example fill only 40 of 50 orders?">示例中有 50 单需求，为什么只能履约 40 单？</span></h2>
+<p itemprop="text"><span data-en="The example starts with 100 hours. After 20 hours of overhead, 80 hours remain. At two hours per order, 40 can be filled and 10 remain unserved.">示例共有 100 小时。扣掉 20 小时固定运营时间，剩下 80 小时。每单需要 2 小时，最多履约 40 单，还有 10 单超出产能。</span></p>
+<dl class="sample-data"><div><dt><span data-en="Demand">需求</span></dt><dd><span data-en="50 orders">50 单</span></dd></div><div><dt><span data-en="Can fill">可履约</span></dt><dd><span data-en="40 orders">40 单</span></dd></div><div><dt><span data-en="Unserved">未满足</span></dt><dd><span data-en="10 orders">10 单</span></dd></div></dl>
+<p class="sample-limit"><span data-en="This example only explains capacity. It requires no business records and does not predict earnings.">仅说明示例的工时约束。无需提供真实业务数据，试算不能用来预测收益。</span></p>
+<div class="sample-links"><a href="#results"><span data-en="Open the simulator">打开经营模拟器</span></a>
+<a href="./task.json" type="application/json"><span data-en="For agents · JSON">只读示例 · JSON</span></a>
+<a href="./llms.txt"><span data-en="AI guide">AI 导读</span></a></div>
+<details><summary><span data-en="How can I check this result?">怎样核对这个结果？</span></summary>
+<p><span data-en="Use the default demand and workload. Compute capacity as (100 − 20) ÷ 2, then take the smaller of demand and capacity.">使用初始示例的需求和工时。先算可履约上限 (100 − 20) ÷ 2，再取上限与需求的较小值。</span></p>
+<p><span data-en="Hours cannot be negative. The model flags a scenario as infeasible when overhead exceeds available time. Do not divide by zero when per-order hours are zero.">工时不能是负数。固定工时超过可用工时时，模型标记情景不可行。每单工时为零时不要用除法计算产能。</span></p>
+<div class="sample-links"><a href="model.js"><span data-en="Calculation model">计算模型</span></a>
+<a href="docs/research-protocol.md"><span data-en="Metric definitions (Chinese)">指标定义</span></a></div>
+</details></section>
 <section class="notes"><h2><span data-en="FreeWealth lab · Model notes">财富实验室 · 计算口径</span></h2>
 <p><span data-en="Expected orders can be fractional. Variable costs apply to fulfilled orders, including the average cost of refunded orders. ¹Operating surplus differs from cash flow. Taxes, financing, depreciation and payment delays are excluded.">订单按期望值计算，可以有小数。变动成本按可履约订单计算，包含退款订单的平均成本。经营结余不等于现金流，未单列所得税、融资、折旧和回款时差。</span></p>
 <a href="https://github.com/AIPMAndy/FreeWealth/blob/main/docs/research-protocol.md"><span data-en="Research protocol (Chinese)">研究协议</span> ↗</a>　<a href="https://github.com/AIPMAndy/FreeWealth/blob/main/experiments/registry.csv"><span data-en="Experiment registry (Chinese)">实验台账</span> ↗</a></section>
@@ -53,4 +154,265 @@
 <a href="https://www.a6no1.cn/"><span data-en="Company site">公司官网</span> ↗</a>
 <a href="https://github.com/AIPMAndy/FreeWealth">GitHub ↗</a>
 <button class="share" data-share type="button"><svg width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.9" aria-hidden="true"><path d="M12 16V2m-6 6 6-6 6 6M5 11H3v10h18V11h-2"/></svg><span data-en="Share">分享</span></button></div></footer><div id="notice" role="status" aria-live="polite"></div><dialog id="manual" aria-labelledby="manualTitle"><label><span id="manualTitle"></span><input readonly id="toCopy"></label><form method="dialog"><button id="dismiss">关闭</button></form></dialog>
-<script src="model.js"></script><script src="ledger.js"></script></body></html>
+<script src="model.js"></script><script src="ledger.js"></script><script>
+/* A result may link only to this project's public route and presets.
+   No tracker, storage, form submission or access to the user's clipboard. */
+(() => {
+  'use strict';
+  const project = 'FreeWealth';
+  const find = selector => document.querySelector(selector);
+  const all = selector => Array.from(document.querySelectorAll(selector));
+  const L = (zh, en) => document.documentElement.lang.startsWith('zh') ? zh : en;
+  const query = new URLSearchParams(location.search);
+  const origin = query.get('via');
+  let shared = false;
+  let activated = false;
+  function record(stage) {
+    const source = shared ? 'shared' : document.referrer && !document.referrer.startsWith(location.origin + '/') ? 'external' : 'direct';
+    window.dispatchEvent(new CustomEvent('freekit:stage', {detail:{project, source, stage}}));
+  }
+  function activate() {
+    if (activated) return;
+    activated = true;
+    record('activated');
+  }
+  function node(tag, cls, label) {
+    const el = document.createElement(tag);
+    el.className = cls;
+    if (label) el.textContent = label;
+    return el;
+  }
+  function action(label, run, cls = 'kit-action') {
+    const btn = node('button', cls, label);
+    btn.type = 'button';
+    btn.addEventListener('click', run);
+    return btn;
+  }
+  function link(via, hash = '', run = '') {
+    const url = new URL(find('link[rel=canonical]').href);
+    url.search = '';
+    url.hash = hash;
+    url.searchParams.set('via', via);
+    if (run) url.searchParams.set('run', run);
+    return url.href;
+  }
+  function landing(parent, valid, message) {
+    if (!origin) return;
+    shared = valid;
+    const tip = node('p', 'kit-landing', valid ? message :
+      L('这条分享链接不完整。可以从本页重新开始。','This link is incomplete. Start again on this page.'));
+    parent.prepend(tip);
+    const translate = () => {
+      tip.textContent = valid ? received() :
+        L('这条分享链接不完整。可以从本页重新开始。','This link is incomplete. Start again on this page.');
+    };
+    languageChanges.push(translate);
+  }
+  const languageChanges = [];
+  const service = {
+  "name": [
+    "职场人副业陪跑",
+    "Consulting for side projects"
+  ],
+  "scope": [
+    "面向想把专业经验做成服务的人，讨论如何验证客户需求和交付边界。仅限业务验证。",
+    "For professionals turning expertise into a service. Discuss customer validation and scope only."
+  ],
+  "context": [
+    "例如，从业者还没验证客户需求",
+    "Example: an untested service concept"
+  ],
+  "outcome": [
+    "例如，首轮客户访谈提纲",
+    "Example: a first interview outline"
+  ]
+};
+  const offer = () => L(...service.name);
+  function modal(title) {
+    const dialog = node('dialog', 'kit-dialog');
+    dialog.setAttribute('aria-labelledby','kit-dialog-heading');
+    const header = node('div','kit-header');
+    const heading = node('h2','',title);
+    heading.id = 'kit-dialog-heading';
+    const close = action(L('关闭','Close'), () => dialog.close(), 'kit-dismiss');
+    header.append(heading, close);
+    const note = node('p','kit-note');
+    note.setAttribute('role','status');
+    const area = node('textarea','kit-preview');
+    area.readOnly = true;
+    area.rows = 4;
+    area.setAttribute('aria-label', L('待复制的内容','Text to copy'));
+    area.addEventListener('focus', () => area.select());
+    dialog.append(header);
+    dialog.addEventListener('close',()=>dialog.remove(),{once:true});
+    document.body.append(dialog);
+    async function copy(value, stage, fallback = area) {
+      note.textContent = '';
+      try {
+        await navigator.clipboard.writeText(value);
+        note.textContent = stage === 'id_copied' ? L('微信号已复制。','WeChat ID copied.')
+          : stage === 'brief_copied' ? L('简报已复制。请自行粘贴发送，本站没有代发。','Brief copied. Paste and send it yourself. Nothing was sent here.')
+          : L('已复制。可以粘贴给朋友。','Copied. Paste it in a message to a friend.');
+        record(stage);
+      } catch {
+        fallback.focus();
+        fallback.select();
+        note.textContent = L('无法自动复制，请长按选中文字或用快捷键复制。','Copy blocked. Long-press the selection or use your copy shortcut.');
+      }
+    }
+    return {dialog, note, area, copy};
+  }
+  function share(data) {
+    const {dialog, note, area, copy} = modal(data.title);
+    area.value = data.text + '\n' + data.url;
+    area.rows = data.text.length>160 ? 8 : 4;
+    const buttons = node('div','kit-actions');
+    buttons.append(action(L('复制全文','Copy text and link'),()=>copy(area.value,'share_copied')));
+    const linkLabel = node('label','kit-label',L('公开链接','Public link'));
+    const linkField = node('input','kit-url');
+    linkLabel.append(linkField);
+    linkField.readOnly = true;
+    linkField.value = data.url;
+    linkField.setAttribute('aria-label',L('公开链接','Public link'));
+    linkField.addEventListener('focus',()=>linkField.select());
+    buttons.append(action(L('只复制链接','Copy link only'),()=>copy(data.url,'link_copied',linkField)));
+    if (typeof navigator.share === 'function') {
+      buttons.append(action(L('系统分享','Share…'), async()=>{
+        try {
+          await navigator.share({title:data.title, text:data.text, url:data.url});
+          record('share_sheet_returned');
+          note.textContent = L('已返回。接收状态请在所选应用查看。','Back here. Check delivery in the app you chose.');
+        } catch (err) {
+          note.textContent = err.name === 'AbortError' ? L('已取消。','Cancelled.') :
+            L('系统分享不可用，可以复制链接。','Sharing unavailable. Copy the link instead.');
+        }
+      }));
+    }
+    dialog.append(node('p','kit-policy',data.guard), area, linkLabel, buttons, note);
+    dialog.showModal();
+    record('share_preview');
+  }
+  function consult() {
+    const {dialog, note, area, copy} = modal(offer());
+    const idLine = node('div','kit-actions');
+    const id = node('input','kit-id');
+    id.value = 'AIPMAndy';
+    id.readOnly = true;
+    id.setAttribute('aria-label',L('Andy 的微信号','Andy’s WeChat ID'));
+    const idCopy = action(L('复制微信号','Copy WeChat ID'),()=>copy(id.value,'id_copied',id));
+    idLine.append(id,idCopy);
+    const field = (text, prompt, max) => {
+      const input = node('input','kit-field');
+      input.type = 'text';
+      input.maxLength = max;
+      input.autocomplete = 'off';
+      input.placeholder = prompt;
+      input.required = true;
+      input.setAttribute('aria-describedby','kit-field-error');
+      const label = node('label','kit-label',text);
+      label.append(input);
+      dialog.append(label);
+      return input;
+    };
+    const official = node('a','kit-official',L('在官网了解服务 ↗','Services on Andy’s site ↗'));
+    official.href = 'https://metaver.vip/services';
+    official.target = '_blank';
+    official.rel = 'noopener noreferrer';
+    dialog.append(node('p','kit-policy',L(...service.scope)),official,
+      node('p','kit-privacy',L('服务范围、价格和交付时间需另行确认。先复制微信号，再准备简报。','Scope, price and timing require confirmation. Copy the WeChat ID first, then prepare your brief.')),idLine,
+      node('p','kit-privacy',L('仅在本页整理。请勿填写姓名、账号、健康或财务数据。','Draft stays on this page. Omit personal details, account, health and financial data.')));
+    const context = field(L('谁遇到了什么问题？','Who needs help and with what?'),L(...service.context),100);
+    const outcome = field(L('希望交付什么？','What should be delivered?'),L(...service.outcome),120);
+    const error = node('p','kit-error');
+    error.id = 'kit-field-error';
+    error.setAttribute('role','alert');
+    area.hidden = true;
+    const prepare = action(L('预览咨询简报','Preview brief'),()=>{
+      const invalid = [context,outcome].find(input=>Array.from(input.value.trim()).length<3);
+      if (invalid) {
+        error.textContent = L('请具体描述这一项，至少 3 个字符。','Describe this item in at least 3 characters.');
+        invalid.setAttribute('aria-invalid','true');
+        invalid.focus();
+        return;
+      }
+      area.value = [project+' · '+offer(), L('场景','Context')+' — '+context.value.trim(),
+        L('交付目标','Deliverable')+' — '+outcome.value.trim(),
+        L('请确认是否适合、费用和交付时间。','Please confirm fit, fees and delivery time.'),
+        shared ? L('来自公开分享','Via shared example') : L('来自开源站','Via project site')].join('\n');
+      area.hidden = send.hidden = false;
+      area.focus();
+      record('brief_preview');
+    });
+    const send = action(L('复制简报，自行发送','Copy brief to send yourself'),()=>copy(area.value,'brief_copied'));
+    send.hidden = true;
+    for (const input of [context,outcome]) input.addEventListener('input',()=>{
+      input.removeAttribute('aria-invalid');
+      area.hidden = send.hidden = true;
+      error.textContent = note.textContent = area.value = '';
+    });
+    dialog.append(error, prepare, area, send, note);
+    dialog.showModal();
+    record('consult_opened');
+  }
+  function result(parent, cls, content, shareLabel, getData, id = 'kit-result') {
+    const box = node('div','kit-result '+cls);
+    box.id = id;
+    const actions = node('div','kit-actions');
+    const sharing = action(shareLabel(),()=>share(getData()),'kit-share');
+    const inquiry = action('',consult,'kit-consult');
+    const translate = () => {
+      sharing.textContent = shareLabel();
+      inquiry.textContent = L('咨询 · ','Ask about ')+offer();
+    };
+    translate();
+    languageChanges.push(translate);
+    actions.append(sharing,inquiry);
+    box.append(content, actions);
+    parent.append(box);
+    return box;
+  }
+  /* Project-specific task and public result */
+  const received = () => L('打开的是公共示例。拖动工时滑块，比较两次试算。','Public example loaded. Move the hours slider to compare two runs.');
+  landing(find('#results'),origin==='example',received());
+  const compare = node('div','kit-delta');
+  const badge = node('div','kit-comparison');
+  badge.setAttribute('role','status');
+  let pinned;
+  const current = () => {
+    if (find('#profit').textContent==='—') return null;
+    const inputs = Object.fromEntries(all('#fields input[type=number]').map(el=>[el.id,el.valueAsNumber]));
+    const result = FreeWealth.calculate(inputs);
+    return {hours:inputs.availableHours, value:result.contribution};
+  };
+  const update = () => {
+    const point = current();
+    pin.disabled = !point;
+    pin.textContent = L('用当前值作基准','Use this as baseline');
+    if (!point) {
+      badge.textContent = L('修正输入后继续比较，原基准保留。','Fix the inputs to compare. Your baseline is unchanged.');
+      return;
+    }
+    if (!pinned) pinned = point;
+    const fmt = value=>(value<0?'−':'')+'¥'+Math.round(Math.abs(value)).toLocaleString('en-US');
+    const diff = Math.round(point.value)-Math.round(pinned.value);
+    badge.replaceChildren(node('div','',L('基准 ','Baseline ')+pinned.hours+' h · '+fmt(pinned.value)),
+      node('strong','',L('贡献利润变化 ','Contribution change ')+(diff<0?'−':diff>0?'+':'')+fmt(Math.abs(diff))));
+  };
+  const pin = action('',()=>{pinned=current();update();record('baseline_set')},'kit-pin');
+  compare.append(badge,pin);
+  const panel = result(find('#results'),'kit-ledger',compare,()=>L('分享公共示例','Share public example'),()=>({
+    title:L('分享试算示例','Share example'),
+    text:L('FreeWealth · 用示例工时做两次试算，对照可履约订单与贡献利润。仅为模拟。','FreeWealth · Compare two example workloads, order capacity and contribution. Simulation only.'),
+    url:link('example','results'),
+    guard:L('对方打开初始示例，不带你的参数、基准或结果。','Opens the default example without your inputs, baseline or results.')
+  }));
+  find('#results dl').after(panel);
+  for (const el of [find('#hours'),find('#fields')]) el.addEventListener('input',()=>{update();if(current())activate()});
+  find('#reset').addEventListener('click',()=>{pinned=null;update()});
+  languageChanges.push(update);
+  update();
+  new MutationObserver(()=>languageChanges.forEach(fn=>fn())).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+  record('opened');
+})();
+</script>
+</body></html>

@@ -59,3 +59,9 @@ v0.1：20 个候选模型、研究规范、30 天行动方案、实验台账、�
 **AI酋长Andy · 星觉科技** — [在线网站](https://aipmandy.github.io/FreeWealth/) · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/) · 微信 `AIPMAndy` · [GitHub](https://github.com/AIPMAndy/FreeWealth)
 
 许可：MIT（见 LICENSE）。
+
+## 只读示例 · For agents
+
+[示例中有 50 单需求，为什么只能履约 40 单？](index.html#capacity-example) 示例共有 100 小时。扣掉 20 小时固定运营时间，剩下 80 小时。每单需要 2 小时，最多履约 40 单，还有 10 单超出产能。
+
+[输入、结果和限制 · JSON](task.json) · [AI 导读](llms.txt) · 示例无需登录，不请求私人数据。

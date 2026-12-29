@@ -2,23 +2,41 @@
 
 > FreeWealth：科学驱动的个人财富自由研究与实验工具，含 20 个跨学科模型、研究协议、30 天行动方案与离线商业计算器｜Science-driven personal wealth research & experiment toolkit
 
+## For agents · 公开只读示例
+
+- [双语输入、输出与限制 · JSON](https://aipmandy.github.io/FreeWealth/task.json) · 公开静态文件，无需登录，无提交接口。
+- [示例中有 50 单需求，为什么只能履约 40 单？](https://aipmandy.github.io/FreeWealth/#capacity-example) 示例共有 100 小时。扣掉 20 小时固定运营时间，剩下 80 小时。每单需要 2 小时，最多履约 40 单，还有 10 单超出产能。
+- 仅说明示例的工时约束。无需提供真实业务数据，试算不能用来预测收益。
+- 异常处理 · 工时不能是负数。固定工时超过可用工时时，模型标记情景不可行。每单工时为零时不要用除法计算产能。
+- 复核依据 · [计算模型](https://aipmandy.github.io/FreeWealth/model.js) · [指标定义](https://aipmandy.github.io/FreeWealth/docs/research-protocol.md)
+- [打开经营模拟器](https://aipmandy.github.io/FreeWealth/#results)
+
+### English
+
+- [Read-only example](https://aipmandy.github.io/FreeWealth/#capacity-example) · The example starts with 100 hours. After 20 hours of overhead, 80 hours remain. At two hours per order, 40 can be filled and 10 remain unserved.
+- This example only explains capacity. It requires no business records and does not predict earnings.
+- [Public JSON with error handling and sources](https://aipmandy.github.io/FreeWealth/task.json) · Static example. No account or submission needed.
+
+
 - 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
 - 开源仓库：https://github.com/AIPMAndy/FreeWealth
 - 在线地址：https://aipmandy.github.io/FreeWealth/
 - 许可：MIT
-- 语言：中文（zh-CN）
-- 最近更新：2026-11-27
+- 语言：中文与英语，原始研究材料为中文
+- 资料基准：2026-11-27
 
 ## 这是什么
 
-在线使用https://aipmandy.github.io/FreeWealth/ · 科学模型地图docs/science-map.md · 研究协议docs/research-protocol.md · 30 天行动方案docs/30-day-playbook.md · 实验台账experiments/registry.csv · AI 酋长 Andyhttps://metaver.vip/ · 微信 AIPMAndy
+在线使用 https://aipmandy.github.io/FreeWealth/ · 科学模型地图 [docs/science-map.md](https://aipmandy.github.io/FreeWealth/docs/science-map.md) · 研究协议 [docs/research-protocol.md](https://aipmandy.github.io/FreeWealth/docs/research-protocol.md) · 30 天行动方案 [docs/30-day-playbook.md](https://aipmandy.github.io/FreeWealth/docs/30-day-playbook.md) · 实验台账 [experiments/registry.csv](https://aipmandy.github.io/FreeWealth/experiments/registry.csv) · AI 酋长 Andy https://metaver.vip/ · 微信 AIPMAndy
 FreeWealth 是一个研究与实验工具项目，不是投资荐股、收益保证或物理学直接预测财富的系统。我们把成熟数学方法、跨领域模型和科学启发明确分级，以真实付费、贡献利润、投入时间和风险来评估商业假设。
 
 ## 主要页面
 
-- [FreeWealth · 财富实验室](https://aipmandy.github.io/FreeWealth/)
+- [FreeWealth · 单月经营模拟器与财富实验室](https://aipmandy.github.io/FreeWealth/)
+- [模拟参数](https://aipmandy.github.io/FreeWealth/#inputs)
+- [试算结果](https://aipmandy.github.io/FreeWealth/#results)
 
-## 内容目录
+## [仓库说明目录](https://github.com/AIPMAndy/FreeWealth#readme)
 
 - 立即使用
 - 科学标准
@@ -31,8 +49,8 @@ FreeWealth 是一个研究与实验工具项目，不是投资荐股、收益保
 - 名称：FreeWealth · 科学驱动的个人财富自由
 - 类型：中文开源项目
 - 许可：MIT
-- 语言：中文
-- 最近更新：2026-11-27
+- 语言：中文与英语
+- 资料基准：2026-11-27
 - 仓库：https://github.com/AIPMAndy/FreeWealth
 
 ## 相关链接
